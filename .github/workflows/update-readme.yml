@@ -1,0 +1,43 @@
+name: Update Profile README
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate dynamic README sections
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/update_readme.py
+
+      - name: Commit and push changes if updated
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes to README.md; skipping commit."
+            exit 0
+          fi
+          git config user.name "EEMEEMMEEx"
+          git config user.email "saweksoot@gmail.com"
+          git add README.md
+          git commit -m "chore(profile): refresh dynamic README stats and recent repos"
+          git push
