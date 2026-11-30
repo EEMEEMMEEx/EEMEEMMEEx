@@ -122,7 +122,7 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Language | Stars | Last Push | Description |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Drive-Test-5G-LTE-RF](https://github.com/EEMEEMMEEx/Drive-Test-5G-LTE-RF)** | `Kotlin` | 0 | `2026-11-28` | RF Field Suite — 5G NR / LTE / GSM Drive Test Telemetry, Route Mapping & Diagnostics Android App |
+| **[Drive-Test-5G-LTE-RF](https://github.com/EEMEEMMEEx/Drive-Test-5G-LTE-RF)** | `Kotlin` | 0 | `2026-11-30` | RF Field Suite — 5G NR / LTE / GSM Drive Test Telemetry, Route Mapping & Diagnostics Android App |
 | **[Stock-Flow](https://github.com/EEMEEMMEEx/Stock-Flow)** | `JavaScript` | 2 | `2026-11-25` | Enterprise-grade Inventory & Material Flow OS with POS Rapid Dispatch, Atomic Concurrency (PostgreSQL), Granular... |
 | **[rongyok-desk](https://github.com/EEMEEMMEEx/rongyok-desk)** | `Rust` | 0 | `2026-11-16` | Rongyok Desk — dedicated single-site browser for rongyok.com |
 | **[SKILL-gmail-smtp](https://github.com/EEMEEMMEEx/SKILL-gmail-smtp)** | `JavaScript` | 1 | `2026-08-31` | Production-grade Gmail SMTP configuration, Microsoft 365 Group delivery runbook, RFC 2047 Thai header encoder, and... |
@@ -136,7 +136,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public_Repos-26-0ea5e9?style=flat-square" alt="Public Repos: 26" />
+  <img src="https://img.shields.io/badge/Public_Repos-27-0ea5e9?style=flat-square" alt="Public Repos: 27" />
   <img src="https://img.shields.io/badge/Original_Projects-12-6366f1?style=flat-square" alt="Original Projects: 12" />
   <img src="https://img.shields.io/badge/Public_Stars-7-f59e0b?style=flat-square" alt="Public Stars: 7" />
   <img src="https://img.shields.io/badge/Followers-3-10b981?style=flat-square" alt="Followers: 3" />
