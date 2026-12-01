@@ -136,7 +136,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public_Repos-27-0ea5e9?style=flat-square" alt="Public Repos: 27" />
+  <img src="https://img.shields.io/badge/Public_Repos-28-0ea5e9?style=flat-square" alt="Public Repos: 28" />
   <img src="https://img.shields.io/badge/Original_Projects-12-6366f1?style=flat-square" alt="Original Projects: 12" />
   <img src="https://img.shields.io/badge/Public_Stars-7-f59e0b?style=flat-square" alt="Public Stars: 7" />
   <img src="https://img.shields.io/badge/Followers-3-10b981?style=flat-square" alt="Followers: 3" />
