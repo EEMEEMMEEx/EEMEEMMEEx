@@ -122,8 +122,8 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Language | Stars | Last Push | Description |
 | :--- | :--- | :---: | :---: | :--- |
+| **[Stock-Flow](https://github.com/EEMEEMMEEx/Stock-Flow)** | `JavaScript` | 2 | `2026-12-02` | Enterprise-grade Inventory & Material Flow OS with POS Rapid Dispatch, Atomic Concurrency (PostgreSQL), Granular... |
 | **[Drive-Test-5G-LTE-RF](https://github.com/EEMEEMMEEx/Drive-Test-5G-LTE-RF)** | `Kotlin` | 0 | `2026-11-30` | RF Field Suite — 5G NR / LTE / GSM Drive Test Telemetry, Route Mapping & Diagnostics Android App |
-| **[Stock-Flow](https://github.com/EEMEEMMEEx/Stock-Flow)** | `JavaScript` | 2 | `2026-11-25` | Enterprise-grade Inventory & Material Flow OS with POS Rapid Dispatch, Atomic Concurrency (PostgreSQL), Granular... |
 | **[rongyok-desk](https://github.com/EEMEEMMEEx/rongyok-desk)** | `Rust` | 0 | `2026-11-16` | Rongyok Desk — dedicated single-site browser for rongyok.com |
 | **[SKILL-gmail-smtp](https://github.com/EEMEEMMEEx/SKILL-gmail-smtp)** | `JavaScript` | 1 | `2026-08-31` | Production-grade Gmail SMTP configuration, Microsoft 365 Group delivery runbook, RFC 2047 Thai header encoder, and... |
 | **[Universal-Watermark](https://github.com/EEMEEMMEEx/Universal-Watermark)** | `Kotlin` | 2 | `2026-07-08` | An advanced Android camera app that automatically adds customizable watermarks (Date, Location, Notes) to photos... |
