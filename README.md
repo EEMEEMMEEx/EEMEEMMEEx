@@ -122,12 +122,12 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Language | Stars | Last Push | Description |
 | :--- | :--- | :---: | :---: | :--- |
+| **[agy-kit](https://github.com/EEMEEMMEEx/agy-kit)** | `JavaScript` | 0 | `2026-12-07` | Unified Antigravity toolkit: plugin sidecar, Electron app.asar patcher, local proxy, model gateway, and MCP/IDE CLI |
 | **[Drive-Test-5G-LTE-RF](https://github.com/EEMEEMMEEx/Drive-Test-5G-LTE-RF)** | `Kotlin` | 0 | `2026-12-04` | RF Field Suite — 5G NR / LTE / GSM Drive Test Telemetry, Route Mapping & Diagnostics Android App |
 | **[Stock-Flow](https://github.com/EEMEEMMEEx/Stock-Flow)** | `JavaScript` | 2 | `2026-12-02` | Enterprise-grade Inventory & Material Flow OS with POS Rapid Dispatch, Atomic Concurrency (PostgreSQL), Granular... |
 | **[rongyok-desk](https://github.com/EEMEEMMEEx/rongyok-desk)** | `Rust` | 0 | `2026-11-16` | Rongyok Desk — dedicated single-site browser for rongyok.com |
 | **[SKILL-gmail-smtp](https://github.com/EEMEEMMEEx/SKILL-gmail-smtp)** | `JavaScript` | 1 | `2026-08-31` | Production-grade Gmail SMTP configuration, Microsoft 365 Group delivery runbook, RFC 2047 Thai header encoder, and... |
 | **[Universal-Watermark](https://github.com/EEMEEMMEEx/Universal-Watermark)** | `Kotlin` | 2 | `2026-07-08` | An advanced Android camera app that automatically adds customizable watermarks (Date, Location, Notes) to photos... |
-| **[excel-image-insertion-controller](https://github.com/EEMEEMMEEx/excel-image-insertion-controller)** | `HTML` | 0 | `2026-05-10` | A standalone Python GUI tool for high-performance Excel image insertion with 4-click gesture, drag & drop, and... |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -136,8 +136,8 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public_Repos-29-0ea5e9?style=flat-square" alt="Public Repos: 29" />
-  <img src="https://img.shields.io/badge/Original_Projects-12-6366f1?style=flat-square" alt="Original Projects: 12" />
+  <img src="https://img.shields.io/badge/Public_Repos-32-0ea5e9?style=flat-square" alt="Public Repos: 32" />
+  <img src="https://img.shields.io/badge/Original_Projects-13-6366f1?style=flat-square" alt="Original Projects: 13" />
   <img src="https://img.shields.io/badge/Public_Stars-7-f59e0b?style=flat-square" alt="Public Stars: 7" />
   <img src="https://img.shields.io/badge/Followers-3-10b981?style=flat-square" alt="Followers: 3" />
 </p>
