@@ -122,8 +122,8 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Language | Stars | Last Push | Description |
 | :--- | :--- | :---: | :---: | :--- |
-| **[agy-kit](https://github.com/EEMEEMMEEx/agy-kit)** | `JavaScript` | 0 | `2026-12-27` | Extend, monitor, patch, and route Antigravity from one CLI — Control Center plugin, safe app.asar patcher, local... |
-| **[Stock-Flow](https://github.com/EEMEEMMEEx/Stock-Flow)** | `JavaScript` | 2 | `2026-12-20` | Enterprise-grade Inventory & Material Flow OS with POS Rapid Dispatch, Atomic Concurrency (PostgreSQL), Granular... |
+| **[agy-kit](https://github.com/EEMEEMMEEx/agy-kit)** | `JavaScript` | 0 | `2026-12-28` | Extend, monitor, patch, and route Antigravity from one CLI — Control Center plugin, safe app.asar patcher, local... |
+| **[Stock-Flow](https://github.com/EEMEEMMEEx/Stock-Flow)** | `JavaScript` | 2 | `2026-12-27` | Enterprise-grade Inventory & Material Flow OS with POS Rapid Dispatch, Atomic Concurrency (PostgreSQL), Granular... |
 | **[Universal-Watermark](https://github.com/EEMEEMMEEx/Universal-Watermark)** | `Kotlin` | 2 | `2026-12-17` | An advanced Android camera app that automatically adds customizable watermarks (Date, Location, Notes) to photos... |
 | **[Drive-Test-5G-LTE-RF](https://github.com/EEMEEMMEEx/Drive-Test-5G-LTE-RF)** | `Kotlin` | 0 | `2026-12-11` | RF Field Suite — 5G NR / LTE / GSM Drive Test Telemetry, Route Mapping & Diagnostics Android App |
 | **[rongyok-desk](https://github.com/EEMEEMMEEx/rongyok-desk)** | `Rust` | 0 | `2026-11-16` | Rongyok Desk — dedicated single-site browser for rongyok.com |
